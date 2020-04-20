@@ -1,0 +1,1 @@
+Rubbergoddess is a fork of FIT's [Rubbergod](https://github.com/toaster192/rubbergod).
