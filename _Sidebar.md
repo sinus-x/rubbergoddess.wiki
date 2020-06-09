@@ -1,10 +1,12 @@
-[Rubbergoddess][home]
+**[Rubbergoddess][home]**
 
 * [Adding the bot][adding-the-bot]
 * [User area][users]
 * [Admin area][admins]
+* [Developers][developers]
 
-[home]: https://www.github.com/sinus-x/rubbergoddess/wiki
-[adding-the-bot]: https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot
-[admins]: https://github.com/sinus-x/rubbergoddess/wiki/admins
-[users]: https://github.com/sinus-x/rubbergoddess/wiki/users
+[home]: https://github.com/sinus-x/rubbergoddess/wiki/
+[adding-the-bot]: https://github.com/sinus-x/rubbergoddess/wiki/1.0-adding-the-bot
+[users]: https://github.com/sinus-x/rubbergoddess/wiki/2.0-users
+[admin]: https://github.com/sinus-x/rubbergoddess/wiki/3.0-admins
+[developers]: https://github.com/sinus-x/rubbergoddess/wiki/4.0-developers

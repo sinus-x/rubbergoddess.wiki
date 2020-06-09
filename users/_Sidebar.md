@@ -2,17 +2,16 @@
 
 * [Adding the bot][adding-the-bot]
 * **[User area][users]**
-  * [Karma](https://github.com/sinus-x/rubbergoddess/wiki/users/karma)
-  * [Voice](https://github.com/sinus-x/rubbergoddess/wiki/users/voice)
-  * [Shop](https://github.com/sinus-x/rubbergoddess/wiki/users/shop)
-  * [Review](https://github.com/sinus-x/rubbergoddess/wiki/users/review)
-  * [Random](https://github.com/sinus-x/rubbergoddess/wiki/users/random)
-  * [Meme](https://github.com/sinus-x/rubbergoddess/wiki/users/meme)
+  * [Karma](https://github.com/sinus-x/rubbergoddess/wiki/2.1-karma)
+  * [Meme](https://github.com/sinus-x/rubbergoddess/wiki/2.2-meme)
+  * [Review](https://github.com/sinus-x/rubbergoddess/wiki/2.3-review)
+  * [Shop](https://github.com/sinus-x/rubbergoddess/wiki/2.4-shop)
+  * [Voice](https://github.com/sinus-x/rubbergoddess/wiki/2.5-voice)
 * [Admin area][admins]
 * [Developers][developers]
 
-[home]: https://www.github.com/sinus-x/rubbergoddess/wiki
-[adding-the-bot]: https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot
-[admins]: https://github.com/sinus-x/rubbergoddess/wiki/admins
-[users]: https://github.com/sinus-x/rubbergoddess/wiki/users
-[developers]: https://github.com/sinus-x/rubbergoddess/wiki/developers
+[home]: https://github.com/sinus-x/rubbergoddess/wiki/
+[adding-the-bot]: https://github.com/sinus-x/rubbergoddess/wiki/1.0-adding-the-bot
+[users]: https://github.com/sinus-x/rubbergoddess/wiki/2.0-users
+[admin]: https://github.com/sinus-x/rubbergoddess/wiki/3.0-admins
+[developers]: https://github.com/sinus-x/rubbergoddess/wiki/4.0-developers

@@ -14,7 +14,7 @@ If you...
 - ...are a developer, you can go [here][developers].
 
 
-[adding-the-bot]: https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot
-[admin]: https://github.com/sinus-x/rubbergoddess/wiki/admins
-[users]: https://github.com/sinus-x/rubbergoddess/wiki/users
-[developers]: https://github.com/sinus-x/rubbergoddess/wiki/developers
+[adding-the-bot]: https://github.com/sinus-x/rubbergoddess/wiki/1.0-adding-the-bot
+[users]: https://github.com/sinus-x/rubbergoddess/wiki/2.0-users
+[admin]: https://github.com/sinus-x/rubbergoddess/wiki/3.0-admins
+[developers]: https://github.com/sinus-x/rubbergoddess/wiki/4.0-developers
