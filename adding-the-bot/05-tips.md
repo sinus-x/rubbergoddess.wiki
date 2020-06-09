@@ -7,6 +7,9 @@ You can use `curl` to send json POST request to Discord servers with a simple sc
 
 ```sh
 #!/bin/sh
+# wait a bit, to make sure the network is up
+sleep 20
+# send payload
 curl -H "Content-Type: application/json" -X POST -d '{"username": "Display username", "Content": "Text of the message", "avatar_url": "https://example.com/avatar.jpg"}' https://discordapp.com/api/webhooks/...
 ```
 Add it as a cron job (`crontab -e`, use `@reboot` prefix) and make sure the file is marked as executable.
