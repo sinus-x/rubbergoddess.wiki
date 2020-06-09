@@ -1,7 +1,6 @@
-Rubbergoddess is a fork of FIT's [Rubbergod](https://github.com/toaster192/rubbergod).
+# Adding the bot
 
-# Table of contents
-## [Preparing the system](https://github.com/sinus-x/rubbergoddess/wiki/1.-Preparing-the-system)
+## [Preparing the system](https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot/01-prepare)
 Before cloning the repository, you should set up an linux account on your server, in order to have clean workspace:
 
 - Creating the user
@@ -10,23 +9,27 @@ Before cloning the repository, you should set up an linux account on your server
 - Allowing privileged commands
 - Setting up command aliases
 
-## [Setting up](https://github.com/sinus-x/rubbergoddess/wiki/2.-Setting-up)
+## [Setting up](https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot/02-setup)
 Cloning the repository and setting it up:
 
 - Docker version
 - systemd version
 
-## [Hosting](https://github.com/sinus-x/rubbergoddess/wiki/3.-Hosting)
+## [Hosting](https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot/03-Hosting)
 Because running the script directly is problematic, this section describes
 
 - Setting up systemd service for docker
 - Setting up systemd directly
 - Setting up docker directly
-- Setting up standalone hosting with `hohup`
+- Setting up standalone hosting with `nohup`
 
-## [Database](https://github.com/sinus-x/rubbergoddess/wiki/4.-Database)
-Tips for its maintenance:
+## [Database](https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot/04-database)
+Database maintenance:
 
 - Opening Postgres shell
 - Backing up
 - Setting up automatic backups
+
+## [Tips](https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot/05-tips)
+
+- How to add system boot webhook

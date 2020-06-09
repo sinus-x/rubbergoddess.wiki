@@ -1,3 +1,5 @@
+# Database
+
 The Docker containers are Alpine linux boxes, which means that you can open shell inside of them:
 ```bash
 docker exec -it rubbergoddess_db_1 sh
@@ -15,14 +17,14 @@ psql
 
 Once the psql shell is ready, you can display all databases with `\l`, all tables with `\dt` and use standard SQL queries like `SELECT * FROM users`.
 
-# Backups
+## Backups
 Please note that migration between docker and standalone installation is possible, but requires some manual editing of the dump file:
 - Cut down database operations
 - Rename database (`postgres` to `rubbergoddess`)
 - `DROP` all existing tables
 You should have at least basic knowledge of SQL before you do this.
 
-## Docker
+### Docker
 ```bash
 # backup
 docker exec -it rubbergoddess_db_1 pg_dumpall -c -U postgres > "~/backups/dump_`date +%Y-%m-%d"_"%H-%M-%S`.sql"
@@ -30,7 +32,7 @@ docker exec -it rubbergoddess_db_1 pg_dumpall -c -U postgres > "~/backups/dump_`
 cat dump.sql | docker exec -it rubbergoddess_db_1 psql -U postgres
 ```
 
-## Standalone
+### Standalone
 ```bash
 # backup
 pg_dump rubbergoddess > "~/backups/dump_`date +%Y-%m-%d"_"%H:%M:%S`.sql"
@@ -38,7 +40,7 @@ pg_dump rubbergoddess > "~/backups/dump_`date +%Y-%m-%d"_"%H:%M:%S`.sql"
 cat dump.sql | psql
 ```
 
-# Automatic backups
+## Automatic backups
 Rubbergoddess provides a helper script for both hosting options. You can set up a cron job to do the backup (every day at 5AM in this example) with `crontab -e`:
 
 ```

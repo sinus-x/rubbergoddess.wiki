@@ -2,13 +2,17 @@ Clone the repository.
 ```bash
 cd ~
 git clone https://github.com/sinus-x/rubbergoddess.git
+# OR
+git clone git@github.com:sinus-x/rubbergoddess.git
 ```
 
 You need to configure the bot in order for it to start. There are two files, that need adjusting: `config.json` and `emotes.py`. Copy their `.default`/`.template` versions and fill all the variables.
 
+You may also want to do that with the `text.default.json` file -- this step is fully optional.
+
 ---
 
-There are two ways of hosting the bot: as a docker container or as a standalone service. Both have their pros and cons; read both and decide what suits you better.
+There are two ways of hosting the bot: as a docker container or as a standalone service. Both have their pros and cons; read below and decide what suits you better.
 
 # Docker
 The Alpine linux docker containers (bot and database) allow running the bot without touching the hosting environment. On the other hand, it is another management layer (in means of increased CPU/RAM usage on Raspberry Pi or more difficult access to the journalctl in the Admin cog).
@@ -54,4 +58,7 @@ Run the bot as any other python script:
 ```bash
 python3 rubbergoddess.py
 ```
-This is not doable in a long term, see [next chapter](https://github.com/sinus-x/rubbergoddess/wiki/3.-Hosting#standalone-systemd)
+
+You do not want to run bot like that; see [Hosting][hosting] section.
+
+[hosting]: https://github.com/sinus-x/rubbergoddess/wiki/adding-the-bot/03-hosting
