@@ -2,11 +2,12 @@
 
 * [Adding the bot][adding-the-bot]
 * **[User area][users]**
-  * [Karma](https://github.com/sinus-x/rubbergoddess/wiki/2.1-karma)
-  * [Meme](https://github.com/sinus-x/rubbergoddess/wiki/2.2-meme)
-  * [Review](https://github.com/sinus-x/rubbergoddess/wiki/2.3-review)
-  * [Shop](https://github.com/sinus-x/rubbergoddess/wiki/2.4-shop)
-  * [Voice](https://github.com/sinus-x/rubbergoddess/wiki/2.5-voice)
+  * [Verification](https://github.com/sinus-x/rubbergoddess/wiki/2.1-verification) ([cs](https://github.com/sinus-x/rubbergoddess/wiki/2.1-verification-cs))
+  * [Karma](https://github.com/sinus-x/rubbergoddess/wiki/2.2-karma)
+  * [Meme](https://github.com/sinus-x/rubbergoddess/wiki/2.3-meme)
+  * [Review](https://github.com/sinus-x/rubbergoddess/wiki/2.4-review)
+  * [Shop](https://github.com/sinus-x/rubbergoddess/wiki/2.5-shop)
+  * [Voice](https://github.com/sinus-x/rubbergoddess/wiki/2.6-voice)
 * [Admin area][admins]
 * [Developers][developers]
 
