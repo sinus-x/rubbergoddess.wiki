@@ -1,11 +1,11 @@
 [Rubbergoddess][home]
 
 * **[Adding the bot][adding-the-bot]** ([česky][adding-the-bot-cs])
-  * [Prepare](https://github.com/sinus-x/rubbergoddess/wiki/1.1-prepare) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.1-prepare))
-  * [Set up](https://github.com/sinus-x/rubbergoddess/wiki/1.2-setup) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.2-setup))
-  * [Hosting](https://github.com/sinus-x/rubbergoddess/wiki/1.3-hosting) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.3-hosting))
-  * [Database](https://github.com/sinus-x/rubbergoddess/wiki/1.4-database) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.4-database))
-  * [Tips](https://github.com/sinus-x/rubbergoddess/wiki/1.5-tips) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.5-tips))
+  * [Prepare](https://github.com/sinus-x/rubbergoddess/wiki/1.1-prepare) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.1-prepare-cs))
+  * [Set up](https://github.com/sinus-x/rubbergoddess/wiki/1.2-setup) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.2-setup-cs))
+  * [Hosting](https://github.com/sinus-x/rubbergoddess/wiki/1.3-hosting) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.3-hosting-cs))
+  * [Database](https://github.com/sinus-x/rubbergoddess/wiki/1.4-database) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.4-database-cs))
+  * [Tips](https://github.com/sinus-x/rubbergoddess/wiki/1.5-tips) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.5-tips-cs))
 * [User area][users]
 * [Admin area][admins]
 * [Developers][developers]
