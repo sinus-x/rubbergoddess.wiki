@@ -3,7 +3,7 @@
 * [Adding the bot][adding-the-bot] ([česky][adding-the-bot-cs])
 * **[User area][users]**
   * [Verification](https://github.com/sinus-x/rubbergoddess/wiki/2.1-verification) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/2.1-verification-cs))
-  * [Karma](https://github.com/sinus-x/rubbergoddess/wiki/2.2-karma)
+  * [Karma](https://github.com/sinus-x/rubbergoddess/wiki/2.2-karma) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/2.2-karma-cs))
   * [Meme](https://github.com/sinus-x/rubbergoddess/wiki/2.3-meme)
   * [Review](https://github.com/sinus-x/rubbergoddess/wiki/2.4-review)
   * [Shop](https://github.com/sinus-x/rubbergoddess/wiki/2.5-shop)
