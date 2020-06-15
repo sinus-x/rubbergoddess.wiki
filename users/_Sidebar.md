@@ -8,6 +8,8 @@
   * [Review](https://github.com/sinus-x/rubbergoddess/wiki/2.4-review)
   * [Shop](https://github.com/sinus-x/rubbergoddess/wiki/2.5-shop)
   * [Voice](https://github.com/sinus-x/rubbergoddess/wiki/2.6-voice)
+  * [Librarian](https://github.com/sinus-x/rubbergoddess/wiki/2.7-librarian) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/2.7-librarian-cs))
+  * [Random](https://github.com/sinus-x/rubbergoddess/wiki/2.8-random) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/2.8-random-cs))
 * [Admin area][admins]
 * [Developers][developers]
 
