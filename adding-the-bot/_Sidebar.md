@@ -6,6 +6,7 @@
   * [Hosting](https://github.com/sinus-x/rubbergoddess/wiki/1.3-hosting) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.3-hosting-cs))
   * [Database](https://github.com/sinus-x/rubbergoddess/wiki/1.4-database) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.4-database-cs))
   * [Tips](https://github.com/sinus-x/rubbergoddess/wiki/1.5-tips) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.5-tips-cs))
+  * [Updating](https://github.com/sinus-x/rubbergoddess/wiki/1.6-updating) ([česky](https://github.com/sinus-x/rubbergoddess/wiki/1.6-updating-cs))
 * [User area][users]
 * [Admin area][admins]
 * [Developers][developers]
