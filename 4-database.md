@@ -52,5 +52,4 @@ Rubbergoddess provides a helper script for both hosting options. You can set up 
 
 Make sure that the script has executable bit setup. (`chmod +x resources/backup._.sh`)
 
-**Note**: The database contains sensitive information (e-mails) and **IS NOT** encrypted. It is up to 
-you to comply with the GDPR rules: limiting access to the server and/or encrypting.
+**Note**: The database contains sensitive information (e-mails) and **IS NOT** encrypted. It is up to you to comply with the GDPR rules: limiting access to the server and/or encrypting.

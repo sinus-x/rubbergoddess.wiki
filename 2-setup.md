@@ -8,9 +8,7 @@ git clone https://github.com/sinus-x/rubbergoddess.git
 git clone git@github.com:sinus-x/rubbergoddess.git
 ```
 
-You'll probably want to use the supported version, eg. the newest tag. Next steps apply to
-upgrading, too.
-
+You'll probably want to use the supported version, eg. the newest tag. Next steps apply to upgrading, too.
 ```bash
 # download all remote information
 git fetch --all --tags --prune
@@ -23,9 +21,7 @@ git checkout tags/v0.3.0
 git switch -
 ```
 
-You need to configure the bot in order for it to start. There are two files, that need adjusting: `config.hjson` and `emotes.hjson`. Copy their `.default`/`.template` versions and fill all the variables.
-
-You may also want to do that with the `text.default.hjson` file -- this step is fully optional.
+You need to configure the bot in order for it to start. Most of the cogs have `config.default.hjson` file: open it to see its values and then create your `config.hjson` in the same directory and fill required values. The same applies to `text.default.hjson`, but you shouldn't need to do that in order to get the bot running.
 
 ---
 
@@ -82,4 +78,4 @@ python3 rubbergoddess.py
 
 You do not want to run bot like that; see [Hosting][hosting] section.
 
-[hosting]: https://github.com/sinus-x/rubbergoddess/wiki/1.3-hosting
+[hosting]: https://github.com/sinus-x/rubbergoddess/wiki/3-hosting

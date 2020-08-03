@@ -1,5 +1,6 @@
-# Setting up the `rubbergoddess` user
-First, we have to create a user the bot will be run under. If you choose another Postges password, you'll have to edit it in your `config.json` file.
+# Setting up the linux user
+
+First, we have to create a user the bot will be run under. If you choose another username (and Postgres password), you'll have to alter some commands and configurations.
 ```bash
 sudo useradd rubbergoddess
 sudo passwd rubbergoddess
@@ -12,6 +13,14 @@ Second step is installing essential tools:
 ```bash
 sudo apt install sudo openssh-server git
 sudo systemctl start sshd
+```
+
+The server should have static IP address, set in `/etc/network/interfaces`. (You can get name of your interface with command `ip a`.)
+```
+allow-hotplug enp0s8
+iface eth0 inet static
+  address 192.168.0.100
+  netmask 255.255.255.0
 ```
 
 The next step is optional. It made my life easier, so I'm including it. Execute:
