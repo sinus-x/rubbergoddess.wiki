@@ -22,6 +22,7 @@ Please note that migration between docker and standalone installation is possibl
 - Cut down database operations
 - Rename database (`postgres` to `rubbergoddess`)
 - `DROP` all existing tables
+
 You should have at least basic knowledge of SQL before you do this.
 
 ### Docker
