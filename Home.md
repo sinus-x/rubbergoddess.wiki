@@ -37,5 +37,5 @@ Database maintenance:
 
 ## [Tips](https://github.com/sinus-x/rubbergoddess/wiki/5-tips)
 
-- How to add system boot webhook
+- Webhooks with CURL
 - How to fully backup the Raspberry Pi SD card
