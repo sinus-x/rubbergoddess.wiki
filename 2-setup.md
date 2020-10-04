@@ -11,17 +11,12 @@ git clone git@github.com:sinus-x/rubbergoddess.git
 You'll probably want to use the supported version, eg. the newest tag. Next steps apply to upgrading, too.
 ```bash
 # download all remote information
-git fetch --all --tags --prune
-# display available tags
-git tag
-# move to newest tag
-git checkout tags/v0.3.0
-
-# if needed, get back to master branch
-git switch -
+git fetch
 ```
 
 You need to configure the bot in order for it to start. Most of the cogs have `config.default.hjson` file: open it to see its values and then create your `config.hjson` in the same directory and fill required values. The same applies to `text.default.hjson`, but you shouldn't need to do that in order to get the bot running.
+
+There is also one general config in `config/config.default.hjson`. The most importatnt entry is the `token`, which you need to get from [Developers](https://discord.com/developers). When creating the bot, make sure you enable the **Server members intent**.
 
 ---
 
