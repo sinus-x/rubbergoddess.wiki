@@ -50,11 +50,18 @@ To run the bot in the background, add `--detach` parameter.
 ## Standalone
 Install the required programs and python modules:
 ```bash
-sudo apt install git python3 python3-dev python3-pip postgresql postgresql-contrib libpq-dev
-pip3 install -r requirements.txt
+sudo apt install git \
+    python3 python3-dev python3-pip python3-setuptools python3-venv \
+    postgresql postgresql-contrib libpq-dev \
+    gcc libffi-dev \
+    libjpeg-dev libtiff-dev libwebp-dev libopenjp2-7-dev
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install wheel
+python3 -m pip install -r requirements.txt
 ```
 
-_Note: **Warden** extension requires additional libraries for image manipulation._
+You may need to build numpy and Pillow from source, which takes some time. Be patient; current progress can be seen from `htop`, for example.
 
 Set up the postgres
 ```bash
@@ -64,7 +71,7 @@ psql -c "CREATE DATABASE rubbergoddess;"
 exit
 ```
 
-It should be possible to run the bot with sqlite3 database; this option is not tested.
+It is possible to run the bot with SQLite3 as database backend, but it is not recommended for production usage.
 
 Run the bot as any other python script:
 ```bash
